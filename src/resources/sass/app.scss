@@ -1,0 +1,22 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+.login-card-width {
+    width: 400px;
+}
+
+.icon-circle {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+}
+
+body {
+    height: 100vh;
+}
